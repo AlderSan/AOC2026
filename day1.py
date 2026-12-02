@@ -48,7 +48,7 @@ def calc_ids_least_common (input:list[tuple[str, int]]) -> int:
     return result
 
 #primary function
-def solver(run_type: str, run_part: int):
+def solver(run_type: str, run_part: int) -> None:
     input = "incorrect type"
     solution = "incorrect part"
 

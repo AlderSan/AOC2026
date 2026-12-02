@@ -8,7 +8,7 @@ puzzle_input = get_data(day=2, year=2026)
 
 test_input = "roygbvroygbvroygbv"
 
-#lookup dict for distances to next color from each color
+#lookup matrix for distances to next color from each color
 next_distance = {
     "r": {
         "r": 6,
@@ -81,8 +81,8 @@ def create_longest_order(instructions:str) -> str:
     return new_instr
 
 
-#primary function
-def solver(run_type: str, run_part: int):
+#primary run function
+def solver(run_type: str, run_part: int) -> None:
     input = "incorrect type"
     solution = "incorrect part"
 

@@ -19,8 +19,8 @@ test_input = ""
 
 
 
-#primary function
-def solver(run_type: str, run_part: int):
+#primary run function
+def solver(run_type: str, run_part: int) -> None:
     input = "incorrect type"
     solution = "incorrect part"
 
